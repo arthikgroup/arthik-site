@@ -1,0 +1,33 @@
+@font-face{font-family:Archivo;src:url(fonts/archivo-latin-variable.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{background:#F1F0EE;color:#16181D;font:17px/1.55 Archivo,system-ui,sans-serif;padding:clamp(16px,3vw,32px);min-height:100vh;display:flex}
+.card{flex:1;background:#FCFCFB;border:1px solid #DAD8D4;padding:clamp(24px,6vw,64px);display:flex;flex-direction:column}
+.col{max-width:34em;width:100%}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:clamp(48px,10vh,112px)}
+.brand{display:flex;align-items:center;gap:10px;color:#2C2926;font-weight:700;font-size:24px;text-decoration:none}
+.brand img{height:32px;width:32px}
+a{color:#16181D;text-underline-offset:3px}
+a:focus-visible{outline:2px solid #16181D;outline-offset:3px}
+h1{font-size:clamp(2rem,6vw,3.25rem);line-height:1.1;font-weight:700;margin-bottom:8px}
+.sub{font-size:1.25rem;color:#5C5C57}
+h1+p:not(.sub),.sub+p{margin-top:32px}
+p+p{margin-top:16px}
+.small{color:#5C5C57;font-size:.9rem}
+h2{font-size:1rem;font-weight:600;margin:40px 0 8px}
+.legal h1{font-size:2rem;margin-bottom:0}
+footer{margin-top:auto;padding-top:20px;border-top:1px solid #DAD8D4;color:#5C5C57;font-size:.9rem;display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto}
+main{padding-bottom:64px}
+footer a{color:#5C5C57}
+.home header{margin-bottom:clamp(40px,8vh,96px)}
+.home main{flex:1;display:flex;flex-direction:column;padding-bottom:32px}
+.ground{margin-top:auto;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px;border-bottom:3px solid #16181D}
+.words{padding-bottom:24px}
+.home h1{font-size:clamp(2.75rem,7vw,6rem);line-height:1;letter-spacing:-.025em}
+.home .sub{font-size:clamp(1.2rem,2.2vw,1.75rem);margin-top:16px;color:#5C5C57}
+.mark{width:clamp(220px,38vw,560px);height:auto;margin:0 0 -2.8% auto;display:block;clip-path:inset(0 0 5% 0)}
+.under{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 56px;padding-top:28px}
+.under p{margin:0;color:#5C5C57}
+.under b{display:block;color:#16181D}
+.under a{display:block}
+@media(max-height:700px) and (min-width:800px){.mark{width:min(38vw,52vh)}}
