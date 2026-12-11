@@ -35,3 +35,6 @@ footer a{color:#5C5C57}
 .status{color:#5C5C57}
 @media(max-width:700px){.row{grid-template-columns:1fr;padding:24px 0}.row p{font-size:1.05rem}.mark{margin-top:8px}}
 @media(max-height:700px) and (min-width:800px){.mark{width:min(38vw,52vh)}}
+.badge{display:inline-flex;align-items:center;gap:10px;font-size:.9rem;font-weight:600;letter-spacing:.02em;color:#2C2926;border:1px solid #DAD8D4;border-radius:999px;padding:6px 14px;margin:0 0 28px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#D2981F;display:block}
+.home .note{font-size:1rem;color:#5C5C57;max-width:30em;margin-top:20px}
