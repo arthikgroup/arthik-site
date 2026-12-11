@@ -26,8 +26,12 @@ footer a{color:#5C5C57}
 .home h1{font-size:clamp(2.75rem,7vw,6rem);line-height:1;letter-spacing:-.025em}
 .home .sub{font-size:clamp(1.2rem,2.2vw,1.75rem);margin-top:16px;color:#5C5C57}
 .mark{width:clamp(220px,38vw,560px);height:auto;margin:0 0 -2.8% auto;display:block;clip-path:inset(0 0 5% 0)}
-.under{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 56px;padding-top:28px}
-.under p{margin:0;color:#5C5C57}
-.under b{display:block;color:#16181D}
-.under a{display:block}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 48px;align-items:center;padding:36px 0;border-bottom:1px solid #DAD8D4}
+.row h2{margin:0;font-size:clamp(1.75rem,3.5vw,2.75rem);line-height:1.1;letter-spacing:-.02em}
+.row p{font-size:1.2rem;color:#5C5C57}
+.me{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px 64px;padding:64px 0 16px}
+.me h3{font-size:1rem;margin-bottom:12px}
+.me p+p{margin-top:16px}
+.status{color:#5C5C57}
+@media(max-width:700px){.row{grid-template-columns:1fr;padding:24px 0}.row p{font-size:1.05rem}.mark{margin-top:8px}}
 @media(max-height:700px) and (min-width:800px){.mark{width:min(38vw,52vh)}}
