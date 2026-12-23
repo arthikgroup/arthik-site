@@ -46,7 +46,7 @@ sicht('.rein',{rootMargin:'0px 0px -7% 0px'});sicht('.wa,.pan,.dl',{threshold:.1
 const brief=$('#brief');if(brief){const feld=$('textarea',brief),waechst=()=>{feld.style.height='auto';feld.style.height=feld.scrollHeight+'px'};feld.oninput=waechst;addEventListener('resize',waechst);document.fonts.ready.then(waechst);
 const wert=n=>new FormData(brief).get(n).trim();
 const text=()=>`${T('Guten Tag','Hello')},\n\n${wert('frei')?wert('frei')+'\n\n':''}${T('Ich würde gern mehr über den Arthik Check erfahren.','I would like to learn more about the Arthik Check.')}\n\n${T('Viele Grüße','Best regards')}\n${[wert('name'),wert('buero')].filter(Boolean).join('\n')}`;
-const post=T('hallo','hello')+'@arthik.de',stand=$('#stand'),sag=x=>stand.textContent=x;
+const post='info@arthik.de',stand=$('#stand'),sag=x=>stand.textContent=x;
 brief.onsubmit=e=>{e.preventDefault();location.href='mailto:'+post+'?subject='+encodeURIComponent(T('Anfrage','Enquiry')+(wert('buero')?T(' von ',' from ')+wert('buero'):T(' zum Arthik Check',' about the Arthik Check')))+'&body='+encodeURIComponent(text());
 sag(T('Nichts passiert? Dann kopieren Sie den Text und schicken ihn an ','Nothing happened? Copy the text and send it to ')+post+'.')};
 $('#kopie').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(text());b.textContent=T('Kopiert','Copied');sag(T('Der Text ist kopiert. Fügen Sie ihn in eine E-Mail an ','The text is copied. Paste it into an email to ')+post+T(' ein.','.'))}catch{sag(T('Kopieren geht hier leider nicht. Schreiben Sie uns direkt an ','Copying does not work here. Please write to us at ')+post+'.')}setTimeout(()=>b.textContent=T('Text kopieren','Copy text'),2200)}}
